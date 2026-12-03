@@ -3,7 +3,7 @@
 
 **The AI Action Firewall.**
 
-The model can decide what to do. SAILLENT decides whether it gets to happen...........
+The model can decide what to do. SAILLENT decides whether it gets to happen..........
 
 [saillent.com](https://www.saillent.com) · info@saillent.com
 
